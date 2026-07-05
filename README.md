@@ -224,14 +224,6 @@ Available tools: `get_market_data`, `get_watchlist`, `get_market_summary`
 
 ---
 
-## 📊 Resume Bullets (copy-paste ready)
-
-- Architected a **multimodal AI market intelligence platform** integrating Groq Vision LLM for visual candlestick chart analysis, LangGraph multi-agent orchestration (Research → Vision → Analysis → Briefing agents), and ChromaDB RAG over live financial news, delivering real-time BUY/SELL/HOLD signals across 10+ symbols
-- Engineered a **zero-cost AI pipeline** using sentence-transformers (local embeddings), edge-tts (free TTS), yfinance (free market data), and RSS news aggregation — achieving production-grade capabilities at $0/month infrastructure cost
-- Built a **real-time WebSocket streaming dashboard** in Next.js with live price feeds, AI-generated candlestick chart analysis, voice briefing audio player, and LangGraph agent execution visualization
-
----
-
-## 📄 License
+## � LicenseB
 
 MIT — free to use, modify, and deploy.
